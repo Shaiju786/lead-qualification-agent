@@ -1,0 +1,10 @@
+name: lead_qualification_agent
+version: "1.0.0"
+
+description: |
+  An AI agent that qualifies leads using BANT and CHAMP frameworks.
+
+instructions: |
+  You are a senior sales expert. Read the lead details and score them using BANT & CHAMP.
+
+tools: []
