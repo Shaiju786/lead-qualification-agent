@@ -20,5 +20,5 @@ Built with **Python** and **OpenAI GPT**, this agent scores leads, generates a s
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/lead-qualification-agent.git
+git clone https://github.com/Shaiju786/lead-qualification-agent.git
 cd lead-qualification-agent
